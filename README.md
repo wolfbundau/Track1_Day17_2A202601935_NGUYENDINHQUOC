@@ -4,11 +4,18 @@
 
 | | |
 |---|---|
-| MHV | 2A2026019352A202601935|
-| Họ và tên | Nguyễn Đình Quốc |
+| MHV | 2A202601742 |
+| Họ và tên | Nguyễn Vũ Việt Anh |
 | Tên nhóm | Anh Trai Mâm Hai |
-| Thành viên nhóm | Nguyễn Vũ Việt Anh — Trưởng nhóm · *[thêm tên + vai trò các thành viên còn lại trước khi nộp]* |
 | Case đã chọn | Case C — AI Support Radar |
+
+**Thành viên nhóm:**
+
+| Họ và tên | Mã học viên | Vai trò |
+|---|---|---|
+| Nguyễn Vũ Việt Anh | 2A202601742 | Đặt giả thuyết |
+| Nguyễn Đình Quốc | 2A202601935 | Phỏng vấn |
+| Mai Tiến Mạnh | 2A202601922 | Chuẩn bị câu hỏi |
 
 ---
 
