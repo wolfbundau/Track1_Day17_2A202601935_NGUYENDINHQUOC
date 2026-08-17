@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| MHV | 2A202601742 |
-| Họ và tên | Nguyễn Vũ Việt Anh |
+| MHV | 2A202601935 |
+| Họ và tên | Nguyễn Đình Quốc |
 | Tên nhóm | Anh Trai Mâm Hai |
 | Case đã chọn | Case C — AI Support Radar |
 
